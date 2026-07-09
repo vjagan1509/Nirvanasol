@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/Nirvanasol/static/css/main.7fabc9fa.css",
+    "main.js": "/Nirvanasol/static/js/main.a8e111a9.js",
+    "static/js/453.60f8bd2a.chunk.js": "/Nirvanasol/static/js/453.60f8bd2a.chunk.js",
+    "static/media/nirvana-background.jpg": "/Nirvanasol/static/media/nirvana-background.95b7d367eb5539f31dca.jpg",
+    "index.html": "/Nirvanasol/index.html",
+    "main.7fabc9fa.css.map": "/Nirvanasol/static/css/main.7fabc9fa.css.map",
+    "main.a8e111a9.js.map": "/Nirvanasol/static/js/main.a8e111a9.js.map",
+    "453.60f8bd2a.chunk.js.map": "/Nirvanasol/static/js/453.60f8bd2a.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.7fabc9fa.css",
+    "static/js/main.a8e111a9.js"
+  ]
+}
